@@ -137,7 +137,7 @@
             
             <div class="flex flex-col items-center {!hasCalculated ? 'text-center' : 'md:items-start'} transition-all duration-1000">
                 <h1 class="font-black tracking-tighter uppercase italic transition-all duration-1000 {!hasCalculated ? 'text-4xl sm:text-8xl mb-4' : 'text-lg sm:text-xl'} text-slate-900">
-                    Time Left
+                    Weeks Left
                 </h1>
                 {#if !hasCalculated}
                     <div in:fade={{ delay: 400, duration: 800 }} class="max-w-xs sm:max-w-md space-y-4 sm:space-y-6">
